@@ -60,4 +60,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://bugnarokdev.github.io/internet-a-quel-prix/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bugnarokdev.github.io/internet-a-quel-prix/"/>
   </url>
+  <url>
+    <loc>https://bugnarokdev.github.io/internet-a-quel-prix/explore/</loc>
+  </url>
 </urlset>
